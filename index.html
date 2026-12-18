@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js")</script>
+  <title>Ipê Digital · Agência de marketing digital e offline no Distrito Federal</title>
+  <meta name="description" content="Agência de marketing digital e offline no Distrito Federal, há mais de 16 anos. Marca, campanhas, tecnologia e dados no mesmo plano. Peça uma consultoria.">
+  <meta property="og:title" content="Ipê Digital">
+  <meta property="og:description" content="Agência de marketing digital e offline no Distrito Federal, há mais de 16 anos. Peça uma consultoria.">
+  <meta property="og:image" content="assets/frames/poster.jpg">
+  <meta name="theme-color" content="#050c0e">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/frames/poster.jpg">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <a href="#inicio" class="marca" aria-label="Ipê Digital, início">
+    <img src="assets/logo.svg" alt="Ipê Digital" class="marca-logo" width="110" height="35">
+  </a>
+  <nav class="menu" id="menu" aria-label="Seções">
+    <a href="#servicos">Serviços</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#clientes">Clientes</a>
+  </nav>
+  <a href="#contato" class="botao botao--topo">Pedir consultoria</a>
+  <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main>
+
+  <!-- ABERTURA: a rede de pontos se conecta conforme a rolagem -->
+  <section id="inicio" class="cine" style="--altura: 400svh" aria-label="Abertura">
+    <div class="cine-palco">
+      <img class="cine-poster" src="assets/frames/poster.jpg" alt="" fetchpriority="high">
+      <canvas class="cine-canvas" aria-hidden="true"></canvas>
+      <div class="cine-sombra cine-sombra--topo"></div>
+      <div class="cine-sombra cine-sombra--esquerda"></div>
+      <div class="cine-sombra cine-sombra--direita"></div>
+      <div class="cine-sombra cine-sombra--base"></div>
+
+      <div class="momento momento--primeiro" data-de="0" data-ate="0.3" data-lado="esquerda">
+        <h1>Marketing que dá fôlego à sua ideia</h1>
+        <p class="apoio">Agência de marketing digital e offline no Distrito Federal, há mais de 16 anos.</p>
+        <div class="acoes">
+          <a href="#contato" class="botao">Pedir consultoria</a>
+          <a href="#projetos" class="botao botao--secundario">Ver projetos</a>
+        </div>
+      </div>
+      <div class="momento momento--direita" data-de="0.38" data-ate="0.68" data-lado="direita">
+        <p class="destaque">Marca, campanha, tecnologia e dados ligados no mesmo plano</p>
+      </div>
+      <div class="momento" data-de="0.76" data-ate="1" data-lado="esquerda">
+        <p class="destaque">Conte em que momento está o seu negócio</p>
+        <a href="#contato" class="botao">Pedir consultoria</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FRASE: quem é a Ipê -->
+  <section id="sobre" class="secao" data-secao="frase" aria-label="Sobre a Ipê Digital">
+    <div class="contem" data-revelar>
+      <p class="frase-grande no">Estratégia de negócio. Criatividade. Tecnologia. <span class="tom">Do Distrito Federal para empresas de diferentes setores.</span></p>
+      <p class="texto-largo">Aproximamos o que a empresa comunica, os canais em que atua e o que aprende com os dados. Nosso papel é entender o momento do negócio, organizar prioridades e construir um caminho de crescimento com o cliente.</p>
+      <dl class="numeros">
+        <div><dt>+16 anos</dt><dd>de mercado digital</dd></div>
+        <div><dt>+600</dt><dd>marcas escaladas</dd></div>
+        <div><dt>+R$&nbsp;500&nbsp;mi</dt><dd>gerados para clientes</dd></div>
+        <div><dt>+R$&nbsp;100&nbsp;mi</dt><dd>geridos em tráfego pago</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- LISTA: serviços -->
+  <section id="servicos" class="secao" data-secao="lista">
+    <div class="contem lista-grade">
+      <div class="lista-cabeca" data-revelar>
+        <h2 class="no">O que a Ipê faz pelo seu negócio</h2>
+        <p>Pode ser um projeto só ou várias frentes juntas, com escopo e acompanhamento combinados no início.</p>
+        <a href="#contato" class="link">Pedir consultoria</a>
+      </div>
+      <div data-revelar>
+        <p class="lista-grupo">Marca e conteúdo</p>
+        <ul class="itens">
+          <li class="item"><div><h3>Branding e design estratégico</h3><p>Posicionamento e identidade que comunicam o seu valor.</p></div></li>
+          <li class="item"><div><h3>Redes sociais e produção audiovisual</h3><p>Conteúdo, foto e vídeo para os canais da marca.</p></div></li>
+          <li class="item"><div><h3>Comunicação offline</h3><p>Impressos, sinalização e materiais institucionais.</p></div></li>
+        </ul>
+        <p class="lista-grupo">Mídia e vendas</p>
+        <ul class="itens">
+          <li class="item"><div><h3>Tráfego pago e crescimento</h3><p>Google, Meta, TikTok, LinkedIn e YouTube.</p></div></li>
+          <li class="item"><div><h3>Gestão de marketplaces</h3><p>Mercado Livre, Amazon, Shopee, TikTok Shop e Magalu.</p></div></li>
+        </ul>
+        <p class="lista-grupo">Tecnologia e dados</p>
+        <ul class="itens">
+          <li class="item"><div><h3>Sites e presença nas buscas</h3><p>Sites, SEO e presença em respostas de ferramentas de IA.</p></div></li>
+          <li class="item"><div><h3>Sistemas, lojas virtuais e aplicativos</h3><p>Lojas, sistemas sob medida e apps Android e iOS.</p></div></li>
+          <li class="item"><div><h3>Integrações e automação</h3><p>Processos e dados conectados entre as ferramentas da operação.</p></div></li>
+        </ul>
+        <p class="lista-grupo">Direção</p>
+        <ul class="itens">
+          <li class="item"><div><h3>Consultoria estratégica de crescimento</h3><p>Diagnóstico, planejamento e direção de negócio.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PASSOS: caminho de trabalho -->
+  <section id="caminho" class="secao" data-secao="passos">
+    <div class="contem">
+      <h2 class="no" data-revelar>Como um projeto anda na Ipê</h2>
+      <ol class="passos" data-revelar>
+        <li><h3>Entender o momento</h3><p>Conversamos sobre objetivos, números atuais e o que já foi tentado.</p></li>
+        <li><h3>Conectar a estratégia</h3><p>Marca, canais e dados entram num plano com prioridades claras.</p></li>
+        <li><h3>Criar e colocar em prática</h3><p>Peças, campanhas, sites e integrações saem do papel.</p></li>
+        <li><h3>Acompanhar e evoluir</h3><p>Relatórios com fonte e período mostram o que ajustar.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- LISTA: projetos entregues -->
+  <section id="projetos" class="secao" data-secao="lista">
+    <div class="contem lista-grade">
+      <div class="lista-cabeca" data-revelar>
+        <h2 class="no">Projetos entregues pela Ipê</h2>
+        <p>Lojas virtuais, sites institucionais e páginas de campanha no ar. Cada nome abre o site do cliente.</p>
+      </div>
+      <div data-revelar>
+        <p class="lista-grupo">Lojas virtuais</p>
+        <ul class="itens itens--projetos">
+          <li class="item"><a href="https://lojanutroplus.com.br" target="_blank" rel="noopener">Nutroplus</a><span>lojanutroplus.com.br</span></li>
+          <li class="item"><a href="https://petskitchen.com.br" target="_blank" rel="noopener">Pets Kitchen</a><span>petskitchen.com.br</span></li>
+          <li class="item"><a href="https://lilioz.com.br" target="_blank" rel="noopener">LilioZ</a><span>lilioz.com.br</span></li>
+          <li class="item"><a href="https://hydrogenmax.com.br" target="_blank" rel="noopener">Hydrogen Max</a><span>hydrogenmax.com.br</span></li>
+          <li class="item"><a href="https://zurymaquinas.com.br" target="_blank" rel="noopener">Zury Máquinas</a><span>zurymaquinas.com.br</span></li>
+        </ul>
+        <p class="lista-grupo">Sites institucionais</p>
+        <ul class="itens itens--projetos">
+          <li class="item"><a href="https://locadorameucarro.com.br" target="_blank" rel="noopener">Locadora Meu Carro</a><span>locadorameucarro.com.br</span></li>
+          <li class="item"><a href="https://institutodomorione.com.br" target="_blank" rel="noopener">Instituto Dom Orione</a><span>institutodomorione.com.br</span></li>
+          <li class="item"><a href="https://obraterapeuticadomorione.com.br" target="_blank" rel="noopener">Obra Terapêutica Dom Orione</a><span>obraterapeuticadomorione.com.br</span></li>
+          <li class="item"><a href="https://jspiscinas.com.br" target="_blank" rel="noopener">JS Piscinas</a><span>jspiscinas.com.br</span></li>
+          <li class="item"><a href="https://locadoraminhamoto.com.br" target="_blank" rel="noopener">Locadora Minha Moto</a><span>locadoraminhamoto.com.br</span></li>
+        </ul>
+        <p class="lista-grupo">Páginas de campanha · Hydrogen Max</p>
+        <ul class="itens itens--projetos">
+          <li class="item"><a href="https://manta.hydrogenmax.com.br" target="_blank" rel="noopener">Manta</a><span>manta.hydrogenmax.com.br</span></li>
+          <li class="item"><a href="https://mascara.hydrogenmax.com.br" target="_blank" rel="noopener">Máscara</a><span>mascara.hydrogenmax.com.br</span></li>
+          <li class="item"><a href="https://hydramax.hydrogenmax.com.br" target="_blank" rel="noopener">Hydramax</a><span>hydramax.hydrogenmax.com.br</span></li>
+          <li class="item"><a href="https://lancamento.hydrogenmax.com.br" target="_blank" rel="noopener">Lançamento</a><span>lancamento.hydrogenmax.com.br</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS: reais, com nome, cargo e empresa -->
+  <section id="clientes" class="secao" data-secao="depoimentos" aria-label="Depoimentos">
+    <div class="contem">
+      <h2 class="no" data-revelar>O que dizem os donos das marcas</h2>
+      <div class="depoimentos-grade" data-revelar>
+        <figure class="depoimento depoimento--grande">
+          <blockquote>Em seis meses, meu faturamento passou de R$&nbsp;130&nbsp;mil para R$&nbsp;500&nbsp;mil. Foi surreal.</blockquote>
+          <figcaption>João Eloy, CEO da Hydrogen Max</figcaption>
+        </figure>
+        <figure class="depoimento">
+          <blockquote>A Ipê triplicou meu faturamento em seis meses de atuação.</blockquote>
+          <figcaption>Zilene Montes, CEO da Zury Máquinas</figcaption>
+        </figure>
+        <figure class="depoimento">
+          <blockquote>A Ipê é nossa parceira constante de resultados há oito anos.</blockquote>
+          <figcaption>Bruno Felizola, CEO da Nutroplus</figcaption>
+        </figure>
+        <figure class="depoimento">
+          <blockquote>Meu e-commerce ficou lindo. A Ipê desenvolveu minha estrutura de vendas do início ao fim e me deu suporte completo.</blockquote>
+          <figcaption>Viviana Mazon, CEO da LilioZ</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO: dados + formulário que chega no e-mail de config.js -->
+  <section id="contato" class="secao" data-secao="visita">
+    <div class="contem visita-grade">
+      <div class="visita-dados" data-revelar>
+        <h2 class="no">Peça uma consultoria</h2>
+        <p>Conte o momento do seu negócio. A equipe responde para combinar a data e o horário da conversa.</p>
+        <dl class="fatos">
+          <dt>WhatsApp</dt><dd><a class="link" data-whats href="#contato">+55 61 99684-0736</a></dd>
+          <dt>E-mail</dt><dd><a class="link" href="mailto:marketing@ipeagenciadigital.com.br">marketing@ipeagenciadigital.com.br</a></dd>
+          <dt>Base</dt><dd>Distrito Federal</dd>
+        </dl>
+        <div class="acoes">
+          <a class="botao botao--secundario" data-whats href="#contato">Chamar no WhatsApp</a>
+        </div>
+      </div>
+      <form class="form" novalidate data-revelar>
+        <h3>Pedido de consultoria</h3>
+        <div class="campo">
+          <label for="f-nome">Nome</label>
+          <input id="f-nome" name="nome" autocomplete="name" required>
+        </div>
+        <div class="campo">
+          <label for="f-empresa">Empresa</label>
+          <input id="f-empresa" name="empresa" autocomplete="organization">
+        </div>
+        <div class="campo">
+          <label for="f-tel">WhatsApp com DDD</label>
+          <input id="f-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel" required>
+        </div>
+        <div class="campo">
+          <label for="f-email">E-mail</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="campo campo--inteiro">
+          <label for="f-msg">Principal objetivo do seu negócio</label>
+          <textarea id="f-msg" name="mensagem" rows="4"></textarea>
+        </div>
+        <input type="text" name="_honey" class="pote" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="botao campo--inteiro">Pedir consultoria</button>
+        <p class="form-status campo--inteiro" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="contem">
+    <img class="rodape-logo" src="assets/logo.svg" alt="Ipê Digital" width="440" height="141" loading="lazy">
+    <div class="rodape-grade">
+      <div>
+        <p class="rodape-titulo">Base</p>
+        <p>Distrito Federal</p>
+      </div>
+      <div>
+        <p class="rodape-titulo">Contato</p>
+        <p><a data-whats href="#contato">+55 61 99684-0736</a></p>
+        <p><a href="mailto:marketing@ipeagenciadigital.com.br">marketing@ipeagenciadigital.com.br</a></p>
+      </div>
+      <div>
+        <p class="rodape-titulo">Clientes</p>
+        <p><a href="https://hub.ipeagenciadigital.com.br/" target="_blank" rel="noopener">Área do cliente</a></p>
+      </div>
+      <div>
+        <p class="rodape-titulo">Ipê Digital</p>
+        <p>© <span data-ano>2026</span></p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a class="whats" data-whats target="_blank" rel="noopener" aria-label="Conversar no WhatsApp" href="#contato">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3Zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>
+</a>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
